@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.cara",
+  "appName": "CARA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
