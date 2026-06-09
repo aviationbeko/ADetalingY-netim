@@ -36,4 +36,4 @@ git push -u origin main
     *   `VITE_SUPABASE_ANON_KEY` = `sb_publishable_c7dGAhuLChmtYwRluZRn-w_BDZ_7_eW`
 5.  **Create Static Site** butonuna basın. 1-2 dakika içinde siteniz canlıya alınacak ve size özel bir URL verilecektir (Örn: `https://cara.onrender.com`).
 
-Artık bu URL üzerinden sisteme yönetici şifreniz (**`2727`**) ile giriş yapıp tüm cihazlardan randevuları takip edebilirsiniz!
+Artık bu URL üzerinden sisteme şifresiz olarak doğrudan randevu numarası sorgulayarak veya "Tüm İşlemler & Geçmiş Randevular" butonuna tıklayarak erişebilir, tüm cihazlardan randevuları canlı olarak takip edebilirsiniz!
